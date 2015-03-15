@@ -1,1 +1,6 @@
-Welcome to the PyHSPF wiki!
+Welcome to the PyHSPF wiki! The concept behind PyHSPF is to create a collaborative development environment for the integration of publically-available datasets and novel hydrologic modeling concepts into the HSPF model using the Python interpreter. The package has many existing utilities and examples that illustrate basic ideas required to build and use HSPF. 
+
+The "core" module translate information from Python to HSPF. If you are curious how PyHSPF does this, there is a new publication in _Environmental Modelling & Software_ that describes how this is done:
+
+[Development of an open-source software package for watershed modeling with the Hydrological Simulation Program in Fortran](http://www.sciencedirect.com/science/article/pii/S1364815215000675)
+
