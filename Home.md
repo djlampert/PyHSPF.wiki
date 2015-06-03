@@ -4,4 +4,8 @@ The "core" module is at the center of PyHSPF. The other modules work to build th
 
 [Development of an open-source software package for watershed modeling with the Hydrological Simulation Program in Fortran](http://www.sciencedirect.com/science/article/pii/S1364815215000675)
 
-If you do not have access to the article and want a copy, just send me an email. Questions and suggestions are always welcome!
+If you do not have access to the article and want a copy, just send me an email. Here is a link to a presentation that describes PyHSPF given at DePy 2015, a conference on Python for data analysis and machine learning:
+
+http://www.pyvideo.org/video/3540/pyhspf-data-integration-software-for-hydrologic 
+
+Questions and suggestions are always welcome!
